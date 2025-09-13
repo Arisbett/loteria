@@ -1,0 +1,104 @@
+{
+	"id":0,
+	"status":200,
+	"code":"ok",
+	"statusTXT":"Solicitud exitosa",
+	"dataInfo":[{
+		"tit":"M4A1-S",
+		"tit1":"industria mecánica",
+		"imgUrl":"img/M4A1_S.png",
+		"zt":"secreto",
+		"color":"#eb4b4b"
+	},{
+		"tit":"Glock_18",
+		"tit1":"La rebelión del desierto",
+		"imgUrl":"img/Glock_18.png",
+		"zt":"secreto",
+		"color":"#eb4b4b"
+	},{
+		"tit":"SCAR_20",
+		"tit1":"Movimiento sangriento",
+		"imgUrl":"img/SCAR_20.png",
+		"zt":"Confidencialidad",
+		"color":"#d32ce6"
+	},{
+		"tit":"P2000",
+		"tit1":"Supremo Veyron",
+		"imgUrl":"img/P2000.png",
+		"zt":"Confidencialidad",
+		"color":"#d32ce6"
+	},{
+		"tit":"M4A4",
+		"tit1":"Espacio muerto",
+		"imgUrl":"img/M4A4.png",
+		"zt":"Confidencialidad",
+		"color":"#d32ce6"
+	},{
+		"tit":"Sawed_Off",
+		"tit1":"destacar",
+		"imgUrl":"img/Sawed_Off.png",
+		"zt":"Restringido",
+		"color":"#8847ff"
+	},{
+		"tit":"R8_Revolver",
+		"tit1":"Reiniciar",
+		"imgUrl":"img/R8_Revolver.png",
+		"zt":"Restringido",
+		"color":"#8847ff"
+	},{
+		"tit":"P90",
+		"tit1":"Arma mortal",
+		"imgUrl":"img/P90.png",
+		"zt":"Restringido",
+		"color":"#8847ff"
+	},{
+		"tit":"AWP",
+		"tit1":"Dragón de fuego uno",
+		"imgUrl":"img/AWP.png",
+		"zt":"Restringido",
+		"color":"#8847ff"
+	},{
+		"tit":"AUG",
+		"tit1":"noble",
+		"imgUrl":"img/AUG.png",
+		"zt":"Restringido",
+		"color":"#8847ff"
+	},{
+		"tit":"Tec_9",
+		"tit1":"Corona de hielo",
+		"imgUrl":"img/Tec_9.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	},{
+		"tit":"SG_553",
+		"tit1":"Aire ligero",
+		"imgUrl":"img/SG_553.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	},{
+		"tit":"PP_Bizon",
+		"tit1":"Segador",
+		"imgUrl":"img/PP_Bizon.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	},{
+		"tit":"NOVA",
+		"tit1":"Exo",
+		"imgUrl":"img/NOVA.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	},{
+		"tit":"MAC_10",
+		"tit1":"El cazador",
+		"imgUrl":"img/MAC_10.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	},{
+		"tit":"Five_Seven",
+		"tit1":"Nombre dominante",
+		"imgUrl":"img/Five_Seven.png",
+		"zt":"buque de guerra",
+		"color":"#4b69ff"
+	}]
+}
+

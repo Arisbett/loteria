@@ -1,0 +1,109 @@
+
+
+            <style>
+            html {
+                font-family: sans-serif;
+            }
+
+            .form input[type="number"] {
+                width: 200px;
+            }
+
+            .lastResult {
+                color: white;
+                padding: 3px;
+            }
+            </style>
+</head>
+
+<body>
+
+    <h1>Lotería</h1>
+
+    <p>Hemos seleccionado un número aleatorio entre 1 y 100. Vea si puede adivinarlo en 10 turnos o menos.
+        Le diremos si su conjetura fue demasiado alta o demasiado baja.</p>
+
+    <div class="form">
+        <label for="guessField">Ingresa un numero aleatorio: </label>
+        <input type="number" min="1" max="100" required id="guessField" class="guessField">
+        <input type="submit" value="Enviar" class="guessSubmit">
+    </div>
+
+    <div class="resultParas">
+        <p class="guesses"></p>
+        <p class="lastResult"></p>
+        <p class="lowOrHi"></p>
+
+    </div>
+
+    <script>
+    let randomNumber = Math.floor(Math.random() * 100) + 1;
+    const guesses = document.querySelector('.guesses');
+    const lastResult = document.querySelector('.lastResult');
+    const lowOrHi = document.querySelector('.lowOrHi');
+    const guessSubmit = document.querySelector('.guessSubmit');
+    const guessField = document.querySelector('.guessField');
+    //const resetButton = document.querySelector('.resetButton');
+    let guessCount = 1;
+    let resetButton;
+
+    function checkGuess() {
+        const userGuess = Number(guessField.value);
+        if (guessCount === 1) {
+            guesses.textContent = 'Números seleccionados: ';
+        }
+
+        guesses.textContent += userGuess + ' ';
+
+        if (userGuess === randomNumber) {
+            lastResult.textContent = '¡FELICIDADES!!';
+            lastResult.style.backgroundColor = 'green';
+            lowOrHi.textContent = '';
+            setGameOver();
+        } else if (guessCount === 10) {
+            lastResult.textContent = '!!!FIN DEL JUEGO!!!';
+            lowOrHi.textContent = '';
+            setGameOver();
+        } else {
+            lastResult.textContent = 'ERROR!';
+            lastResult.style.backgroundColor = 'red';
+            if (userGuess < randomNumber) {
+                lowOrHi.textContent = 'EL NÚMERO ES MUY BAJO!';
+            } else if (userGuess > randomNumber) {
+                lowOrHi.textContent = 'EL NÚMERO ES MUY ALTO!';
+            }
+        }
+
+        guessCount++;
+        guessField.value = '';
+        guessField.focus();
+    }
+
+    guessSubmit.addEventListener('click', checkGuess);
+
+    function setGameOver() {
+        guessField.disabled = true;
+        guessSubmit.disabled = true;
+        resetButton = document.createElement('button');
+        resetButton.textContent = 'INICIAR DE NUEVO EL JUEGO';
+        document.body.appendChild(resetButton);
+        resetButton.addEventListener('click', resetGame);
+    }
+
+    function resetGame() {
+        guessCount = 1;
+        const resetParas = document.querySelectorAll('.resultParas p');
+        for (const resetPara of resetParas) {
+            resetPara.textContent = '';
+        }
+
+        resetButton.parentNode.removeChild(resetButton);
+        guessField.disabled = false;
+        guessSubmit.disabled = false;
+        guessField.value = '';
+        guessField.focus();
+        lastResult.style.backgroundColor = 'white';
+        randomNumber = Math.floor(Math.random() * 100) + 1;
+    }
+    </script>
+
