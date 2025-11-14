@@ -1,0 +1,1 @@
+Un microproyecto que se integró dentro de otra plataforma: un juego de lotería desarrollado con JavaScript, HTML y CSS. Este módulo se adaptó perfectamente al sitio principal y ofreció una experiencia interactiva sin afectar el rendimiento de la web.
